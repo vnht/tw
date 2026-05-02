@@ -1,0 +1,4 @@
+openai>=1.0.0
+together>=1.0.0
+spacy>=3.7.0
+python-dotenv>=1.0.0
